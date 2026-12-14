@@ -1,0 +1,6 @@
+genericName,brandName,atcCode,atcClass,dosageForm,strength,manufacturer,cdscoCode,cdscoSchedule,essentialMedicine,ndcCode,storageCondition
+Amlodipine Besylate,Amlopress-5,C08CA01,"Dihydropyridine calcium channel blockers",Tablet,5 mg,Cipla Ltd,CDSCO-NLEM-C08-01,Schedule H,true,0069-1530,Below 25C
+Omeprazole,Omez-20,A02BC01,"Proton pump inhibitors",Capsule,20 mg,Dr. Reddy's Labs,CDSCO-NLEM-A02-01,Schedule H,true,0186-5020,Below 25C
+Ciprofloxacin,Ciplox-500,J01MA02,"Fluoroquinolones",Tablet,500 mg,Cipla Ltd,CDSCO-NLEM-J01-22,Schedule H1,true,0085-1758,Below 30C
+Epinephrine,Adrenalin 1mg/mL,C01CA24,"Adrenergic and dopaminergic agents",Injection Ampoule,1 mg/mL,Neon Labs,CDSCO-NLEM-C01-04,Schedule H,true,0517-1071,Protect from Light
+Budesonide,Budecort Respules,R03BA02,"Glucocorticoids (Inhalation)",Nebuliser Suspension,0.5 mg/2 mL,Cipla Ltd,CDSCO-NLEM-R03-04,Schedule H,true,0186-1988,Below 25C

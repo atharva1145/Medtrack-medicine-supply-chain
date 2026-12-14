@@ -1,0 +1,26 @@
+# Maven / Java
+target/
+**/target/
+*.jar
+*.war
+*.ear
+*.log
+
+# Node / Frontend
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.vite/
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Environment / Local DB
+.env
+*.local
+*.db
